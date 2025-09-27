@@ -1,0 +1,343 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family:Franklin Gothic;
+}
+header {
+  background-color: black;
+    
+}
+#topo {
+    width: 7 00px;
+    height: 300px;
+    margin: auto;
+}
+
+header{
+    height: 250px;
+}
+
+header h1 {
+    color:white;
+    /*letter-spacing: 12px;*/
+    
+    width: 900px;
+    float:left;
+    padding: 65px 0px 0px 0px;
+    font-size: 45px;
+    text-align: center;
+}
+
+#p1{
+    color:Yellow;
+    text-align: center;
+    font-size: 25px;
+    float:right;
+    padding:25px 790px 0px 0px;
+    letter-spacing: 3px;
+    
+    
+}
+
+header p{
+    color: #FFF;
+    font-size: 20px;
+    width: 600px;
+    float: left;
+}
+
+header img {
+    padding:0px 0px 0px 950px;
+    margin-top: -200px;
+    
+}
+
+aside{
+    float: right;
+    padding: 60px 79px 00px 30px;
+
+
+}
+
+
+nav {
+    background-color: yellow;
+    width: auto;
+    height: 40px;
+
+}
+
+nav ul {
+    list-style-type:none;
+    text-transform: uppercase;
+    
+
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a { /*comment*/
+   
+   width: 175px;
+   display:block;
+   text-align: center;
+   padding: 4px 20px;
+   padding-top: 9px;
+   color:black;
+   font-size: 24px;
+   font-family: Franklin Gothic Medium;
+   text-decoration: none;
+   margin-left: 25px;
+  
+}
+
+nav ul li a:hover { /*hover aplica propriedades no link quando passa o mouse em cima dele*/
+    background-color: #FFF;
+    color: red;
+    text-shadow: 1px 1px 2px #070707;
+ }
+
+ h2{
+    padding: 30px 0px 20px 95px;
+    color:red;
+    letter-spacing: 2px;
+ }
+
+ #p2{
+    font-family:Helvetica;
+    letter-spacing: 2px;
+    font-size:20px;
+    padding: 0px 95px 0px 95px;
+ }
+
+ #p3{
+    font-family:Helvetica;
+    letter-spacing: 2px;
+    font-size:20px;
+    padding: 0px 95px 0px 100px;
+    width: 500px;
+    height: 400px;
+    text-align: justify;
+    color: black;
+
+ }
+
+ #diferente{
+    padding: 30px 0px 20px 100px;
+    color:red;
+    letter-spacing: 2px;
+ }
+
+ #p4{
+    font-family:Helvetica;
+    letter-spacing: 1px;
+    font-size:20px;
+    padding: 0px 95px 0px 90px;
+    width: 500px;
+    height: 400px;
+    text-align: justify;
+    color:black;
+
+ }
+
+ #p5{
+    font-family:Helvetica;
+    letter-spacing: 1px;
+    font-size:20px;
+    padding: 0px 95px 0px 90px;
+    width: 550px;
+    height: 400px;
+    text-align: justify;
+    color: black;
+
+ }
+
+ #mj1{
+    color:Red;
+    text-align: left;
+    font-size: 20px;
+    font-family:Helvetica;
+    padding-left: 90px;
+   
+
+ }
+
+#citacao{
+    text-align: center;
+    padding: 80px;
+    font-family: Helvetica;
+    font-size: 20px;
+    color: #800000;
+}
+
+ 
+
+#unico{
+    text-align: center;
+    font-size: 30px;
+}
+ 
+
+ #muro{
+    
+    margin-top: -700px;
+    padding: 0px 0px 0px 700px;
+    height:453px;
+ }
+
+ figcaption {
+    float: left;
+    width: 200px;
+    text-align: center;
+    font-style: italic;
+    font-size:18px;
+    text-indent: 0;
+    margin: 0.5em;
+    padding:0px 0px 0px 915spx;
+  }
+    
+ 
+ 
+#cidade{
+    width:450px;
+    height:350px;
+    padding: 20px 0px 10px 95px;
+    
+ }
+   
+ #cidade{
+    width:420px;
+    height:350px;
+    padding: 20px 13px 11px 95px;
+    
+ }
+
+ #img2{
+    width:420px;
+    height:350px;
+    padding: 20px 13px 11px 10px;
+
+ }
+
+ #img3{
+    width:420px;
+    height:350px;
+    padding: 20px 13px 11px 10px;
+
+ }
+
+ #cultura{
+    text-align:left;
+    
+    
+ }
+
+ #p8{
+    font-family:Helvetica;
+    font-size:20px;
+    padding: 0px 95px 0px 95px;
+   
+
+ }
+
+ #massa{
+    width:450px;
+    height:350px;
+    padding: 20px 10px 11px 60px;
+    
+ }
+
+
+
+ #bife{
+    width:450px;
+    height:350px;
+    padding: 20px 10px 11px 10px;
+
+ }
+
+ #torta{
+    width:450px;
+    height:350px;
+    padding: 20px 10px 11px 10px;
+   
+
+ }
+
+
+
+h3{
+    padding: 0px 95px 0px 95px;
+    color: blue;
+    text-align: center;
+    font-family:Franklin Gothic Medium;
+    letter-spacing:2px;
+    font-size: 24px;
+}
+
+table{
+    width: 100%;
+    table-layout:fixed;
+    align-items: center;
+    padding: 10px 100px 0px 100px;
+   
+    
+  }
+
+td{ padding:0px;
+    
+       
+}
+
+
+#portao{
+    width:300px ;
+    height: 200px;
+    padding: 30px 50px 0px 80px;
+}
+
+#igreja{
+    width:300px ;
+    height: 200px;
+    padding: 30px 50px 0px 0px;
+}
+
+#catedral{
+    width:300px ;
+    height: 200px;
+    padding: 30px 50px 0px 0px;
+
+}
+
+#centro{
+    width:300px ;
+    height: 200px;
+    padding: 30px 50px 0px 0px;
+
+}
+ footer{
+    margin-top: 40px;
+    background-color: black;
+    height: 80px;
+    color:white;
+    font-family:Helvetica;
+    text-align: center;
+    padding: 30px 0px 0px 30px;
+    letter-spacing: 3px;
+    font-size: 25px;
+    
+ }
+
+
+
+
+
+
+
+ 
+
+ 
